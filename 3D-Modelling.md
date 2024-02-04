@@ -12,3 +12,10 @@
 * Dresser
 * Wardrobe
 * Mess
+
+### Bathroom
+* Bathtub
+* Sink
+* Toilet
+
+
