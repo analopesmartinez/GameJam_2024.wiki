@@ -18,4 +18,11 @@
 * Sink
 * Toilet
 
+### Kitchen
+* Counters
+* Sink
+* Fridge
+* Table
+* Chairs
+
 
