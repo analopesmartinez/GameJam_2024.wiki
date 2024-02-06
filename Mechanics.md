@@ -7,3 +7,7 @@ The value influences key aspects of the game:
 | Controls  | Higher laughter values make controlling Hilda more difficult and unpredictable    |
 | Audio | Higher laughter levels trigger more intense laughing audio clips     |
 | Visuals    | Higher laughter values make visual effects more extreme    |
+
+# To do
+* Calculate amplitude of audio clips to influence blendShape
+* Restructure laughterValue.cs to start/stop value oscillation smoothly and go to center of each level
