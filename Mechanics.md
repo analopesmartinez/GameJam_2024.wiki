@@ -9,6 +9,8 @@ The value influences key aspects of the game:
 | Visuals    | Higher laughter values make visual effects more extreme    |
 
 # To do
-* Calculate amplitude of audio clips to influence blendShape
-* Restructure laughterValue.cs to start/stop value oscillation smoothly and go to center of each level
+* Implement a 'smoothLevel' within the laughterValue script
+* Calculate amplitude of audio clips to influence the blendShape (and maybe other things, like the Laugh-o-Meter)
 * Add some (maybe psychedelic?) visual effects
+
+* ~~Restructure laughterValue.cs to start/stop value oscillation smoothly and go to center of each level~~
