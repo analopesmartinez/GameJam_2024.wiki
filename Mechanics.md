@@ -11,3 +11,4 @@ The value influences key aspects of the game:
 # To do
 * Calculate amplitude of audio clips to influence blendShape
 * Restructure laughterValue.cs to start/stop value oscillation smoothly and go to center of each level
+* Add some (maybe psychedelic?) visual effects
