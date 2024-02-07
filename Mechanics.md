@@ -14,9 +14,3 @@ The value influences key aspects of the game:
 * Add some (maybe psychedelic?) visual effects
 
 * ~~Restructure laughterValue.cs to start/stop value oscillation smoothly and go to center of each level~~
-
-# Objectives
-The main objective is to get Hilda out of the house. Before she can leave, she needs to get ready by completing the following tasks:
-* Brush teeth
-* Prepare lunch
-* Water the plants
